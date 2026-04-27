@@ -1,0 +1,1 @@
+-- Mis primeras prácticas de SQL en Postgres
